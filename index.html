@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+</head>
+<body>
+    <main class="container">
+        <div class="dashboard">
+            <header class="header">
+                <div class="title-icone">
+                     <i class="fa-solid fa-chart-line"></i>
+                    <h1>Daily Task Manager</h1>
+                </div>
+                 <p>Organize da melhor forma suas tarefas diarias </p>
+            </header>
+
+            <section class="task-summary">
+               
+                <div class="information">
+                    <h3>Total Tarefas </h3>
+                    <span> 6</span>
+                </div>
+
+                <div class="information">
+                    <h3>Concluidas </h3>
+                    <span>7</span>
+                </div>
+
+                <div class="information">
+                    <h3> Pendentes </h3>
+                    <span>5</span>
+                </div>
+            </section>
+
+            <div class="add-task">
+                
+                <button commandfor="my-dialog" command="show-modal">
+                    <!-- <i> </i> -->
+                    Adcionar Tarefa
+
+                </button>
+
+                    <dialog class="insert-task" id="my-dialog">
+                        
+                        <form action="">
+                            <label for="name"> Titulo Tarefa</label>
+                            <input type="text" name="nome" id="name" placeholder="Nome da tarefa" required>
+
+                             <label for="descricao">Descricao</label>
+                             <textarea name="descricao" id="descricao"></textarea>
+                             <div class="buttons">
+                               <button type="button" class="close" commandfor="my-dialog" command="close">Close</button>
+                               <button type="submit" class="close" commandfor="my-dialog" command="close">Salvar</button>
+                           </div>
+                        </form>
+                           
+                    </dialog>    
+            </div>
+
+
+             <div class="busca">
+                <form action="">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search">
+                    <div class="estado">
+                        <div class="active">Todas as tarefas <span>3</span></div>
+                        <div>Activos <span>5</span></div>
+                        <div>Completos <span>5</span></div>
+                    </div>
+                </form>
+             </div>
+
+             <div class="tarefas">
+                <ul>
+                    <li class="lista-tarefas">
+                        <div class="task-header">
+                            <h1 class="titulo-tarefas">
+                            </h1>
+                            <i class="fa-solid fa-trash "></i>
+                        </div>
+
+                        <article class="decription">
+
+                        </article>
+                    </li>
+                </ul>
+                
+                
+                
+             </div>
+
+        </div>
+
+    </main>
+</body>
+</html>
